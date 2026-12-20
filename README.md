@@ -1,3 +1,8 @@
+> [!WARNING]
+> 本仓库是 Fe (Fuck_ets100) 最后公开源码快照的 Fork，用于存档与个人继续开发，并非原项目官方仓库。
+> 原仓库未提供明确开源许可证；本 Fork 不声称获得额外授权，也不代表原项目已重新开源。
+> 详情请阅读 [DISCLAIMER.md](DISCLAIMER.md) 与 [PROVENANCE.md](PROVENANCE.md)。
+
 # Fe (Fuck_ets100) · 科大讯飞 e听说作业答案提取与自动完成辅助套件 📱
 
 > 本仓库现作为面向用户的公开文档、使用指南、问题反馈与 Release 下载入口维护。项目源码已转为私有维护，后续正式版本仍会在本仓库的 Releases 页面与官方主站同步发布。
@@ -227,12 +232,3 @@ Fe 的诞生与持续演进离不开以下开源生态与技术贡献者：
 | ![支付宝](./donate/alipay.png) | ![微信](./donate/wechat.png) |
 
 > 💖 感谢每一位陪伴和支持 LastStudio 成长的小伙伴！
-
----
-
-## Fork 说明与免责声明
-
-本仓库保存的是原项目停止公开前的最后源码快照，用于存档与个人继续开发。
-原仓库未提供明确开源许可证，本 fork 不声称代表原项目，也不声称获得额外授权。
-详情见 [DISCLAIMER.md](DISCLAIMER.md) 与 [PROVENANCE.md](PROVENANCE.md)。
-本 fork 初始 README 见 [README.fork.md](README.fork.md)。

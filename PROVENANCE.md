@@ -15,8 +15,7 @@
 
 ## 本仓库文件处理
 
-- README.md：保留原项目最后开源版本的 README 内容，并在末尾追加 fork 说明。
-- README.fork.md：保留本 fork 初始 README 内容。
+- README.md：保留原项目最后开源版本的 README 正文，并在顶部加入 Fork 说明。
 - DISCLAIMER.md：新增免责声明。
 - PROVENANCE.md：新增来源说明。
 - 未添加 LICENSE 文件：原仓库未提供明确许可证，本 fork 不代为授权。
